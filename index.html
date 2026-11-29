@@ -113,6 +113,7 @@ main { flex: 1; }
 .signup-form button { flex: none; font: inherit; font-weight: 600; color: var(--on-accent); background: var(--accent); border: 0; border-radius: 999px; padding: 10px 22px; cursor: pointer; }
 .signup-form button:hover { filter: brightness(1.08); }
 .signup-form button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.signup .signup-more { margin-top: 14px; font-size: var(--step--1); }
 .signup-band .wrap { padding-block: 0 56px; }
 .signup-band .signup { max-width: 44rem; }
 @media (max-width: 720px) {
@@ -168,13 +169,14 @@ main { flex: 1; }
   <div class="signup-band">
     <div class="wrap">
       <section class="signup" aria-labelledby="signup-title">
-        <h2 id="signup-title">Get it by email</h2>
-        <p>One free email every Sunday: new Side of My Desk Research, Claude Code Weekly and the week&rsquo;s AI headlines. Unsubscribe anytime.</p>
+        <h2 id="signup-title">Get AI At The Edge Weekly by email</h2>
+        <p>One free email every Sunday: the week&rsquo;s AI headlines, Claude Code Weekly and Special Editions on big Anthropic launches. Unsubscribe anytime.</p>
         <form class="signup-form" action="https://app.kit.com/forms/10251715/subscriptions" method="post">
           <label for="signup-email">Email address</label>
           <input id="signup-email" type="email" name="email_address" autocomplete="email" placeholder="you@example.com" required>
           <button type="submit">Subscribe</button>
         </form>
+        <p class="signup-more">Want Side of My Desk Research too? It&rsquo;s a separate email, sent when a new edition is ready. <a href="https://research.sideofmydesk.com/">Sign up on the Research site</a>.</p>
       </section>
     </div>
   </div>
