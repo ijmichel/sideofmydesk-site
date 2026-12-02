@@ -106,6 +106,7 @@ main { flex: 1; }
 .signup { background: var(--accent-soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 24px 22px; }
 .signup h2 { margin: 0; font-size: var(--step-1); }
 .signup p { margin: 8px 0 0; color: var(--muted); }
+.signup .signup-offer { margin-top: 12px; color: var(--ink); font-weight: 600; }
 .signup-form { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
 .signup-form label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .signup-form input { flex: 1 1 16rem; min-width: 0; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 10px 16px; }
@@ -169,9 +170,10 @@ main { flex: 1; }
 
   <div class="signup-band">
     <div class="wrap">
-      <section class="signup" aria-labelledby="signup-title">
+      <section class="signup" id="signup" aria-labelledby="signup-title">
         <h2 id="signup-title">Get Side Of My Desk&trade; Sunday: AI News by email</h2>
         <p>One free email every Sunday: the week&rsquo;s AI headlines, Claude Code updates and Special Editions on big Anthropic launches. Unsubscribe anytime.</p>
+        <p class="signup-offer">Sign up and get the free Claude Code Starter Pack: 10 hooks, skills and settings you can paste into a project today.</p>
         <form class="signup-form" action="https://app.kit.com/forms/10251715/subscriptions" method="post">
           <label for="signup-email">Email address</label>
           <input id="signup-email" type="email" name="email_address" autocomplete="email" placeholder="you@example.com" required>
