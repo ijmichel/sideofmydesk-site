@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Side Of My Desk™ Video Publisher</title>
+<meta name="description" content="The internal tool that publishes AI At The Edge videos to our own YouTube channel.">
+<link rel="canonical" href="https://sideofmydesk.com/youtube-uploader/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='6' fill='%232c6a4d'/%3E%3Crect x='4' y='15' width='20' height='3' rx='1.5' fill='%23fff'/%3E%3Crect x='14' y='6' width='8' height='9' rx='1' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+:root {
+  --bg: #f5f7f3; --surface: #ffffff; --ink: #1b2822; --muted: #4c5a53; --line: #d6ddd6; --accent: #2c6a4d;
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", P052, Georgia, serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111814; --surface: #18211c; --ink: #e6ede8; --muted: #a5b3ab; --line: #2b3831; --accent: #7fc4a1; color-scheme: dark; }
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 1.0625rem; line-height: 1.6; min-height: 100vh; display: flex; flex-direction: column; }
+.wrap { max-width: 44rem; margin-inline: auto; width: 100%; padding-inline: max(16px, env(safe-area-inset-left, 0px)); }
+h1, h2 { font-family: var(--font-display); font-weight: 600; line-height: 1.2; margin: 0; }
+h1 { font-size: clamp(2rem, 1.4rem + 2.6vw, 2.6rem); }
+h2 { font-size: 1.25rem; margin-top: 28px; }
+p { margin: 10px 0 0; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.site-head { border-bottom: 1px solid var(--line); }
+.site-head .wrap { padding-block: 18px; }
+.mark { color: var(--ink); text-decoration: none; font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; }
+main { flex: 1; }
+main .wrap { padding-block: 48px 64px; }
+.updated { color: var(--muted); font-size: 0.875rem; }
+.site-foot { border-top: 1px solid var(--line); }
+.site-foot .wrap { display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding-block: 22px; font-size: 0.875rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="site-head"><div class="wrap"><a class="mark" href="/">Side Of My Desk&trade;</a></div></header>
+<main id="main"><div class="wrap">
+<h1>Side Of My Desk&trade; Video Publisher</h1>
+<p>An internal tool, not available to the public. After each daily episode of AI At The Edge is produced, it uploads that episode&rsquo;s video and short clips to our YouTube channel, <a href="https://www.youtube.com/@aiattheedge">@aiattheedge</a>, using YouTube API Services.</p>
+<p>Use of this tool is subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See our <a href="/privacy/">privacy policy</a>.</p>
+<p>Contact: <a href="mailto:youtube@sideofmydesk.com">youtube@sideofmydesk.com</a></p>
+</div></main>
+<footer class="site-foot"><div class="wrap">
+  <span>&copy; 2026 Side Of My Desk LLC, Connecticut</span>
+  <span><a href="/privacy/">Privacy</a></span>
+</div></footer>
+</body>
+</html>
