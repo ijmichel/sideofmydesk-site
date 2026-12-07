@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Side of My Desk</title>
-<meta name="description" content="Side of My Desk is the practice of Ian Michel, a software engineer. It does two things: automation for small Episcopal parish offices, and independent research on AI coding tools.">
-<meta property="og:title" content="Side of My Desk">
-<meta property="og:description" content="Automation for small Episcopal parish offices, and independent research on AI coding tools.">
+<title>Side Of My Desk™</title>
+<meta name="description" content="Side Of My Desk™ is the practice of Ian Michel, a software engineer: AI automation and Claude Code setup for businesses, automation for small Episcopal parish offices, and independent research on AI coding tools.">
+<meta property="og:title" content="Side Of My Desk™">
+<meta property="og:description" content="AI automation and Claude Code setup for businesses, automation for small Episcopal parish offices, and independent research on AI coding tools.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sideofmydesk.com/">
 <link rel="canonical" href="https://sideofmydesk.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='6' fill='%232c6a4d'/%3E%3Crect x='4' y='15' width='20' height='3' rx='1.5' fill='%23fff'/%3E%3Crect x='14' y='6' width='8' height='9' rx='1' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
 <style>
-/* Layout: a short front door. One sentence about who this is, then two equal doors. */
+/* Layout: a short front door. One sentence about who this is, then three equal doors. */
 :root {
   --bg: #f5f7f3;
   --surface: #ffffff;
@@ -82,7 +82,7 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-
 main { flex: 1; }
 .intro .wrap { display: grid; gap: 18px; padding-block: 56px 36px; }
 
-.doors .wrap { display: grid; gap: 24px; grid-template-columns: repeat(2, minmax(0, 1fr)); padding-block: 0 72px; }
+.doors .wrap { display: grid; gap: 24px; grid-template-columns: repeat(3, minmax(0, 1fr)); padding-block: 0 72px; }
 .door {
   display: grid; gap: 14px; align-content: start;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
@@ -117,8 +117,10 @@ main { flex: 1; }
 .signup .signup-more { margin-top: 14px; font-size: var(--step--1); }
 .signup-band .wrap { padding-block: 0 56px; }
 .signup-band .signup { max-width: 44rem; }
-@media (max-width: 720px) {
+@media (max-width: 960px) {
   .doors .wrap { grid-template-columns: 1fr; }
+}
+@media (max-width: 720px) {
   .intro .wrap { padding-block: 40px 28px; }
   .elsewhere { grid-template-columns: 1fr; padding-block: 36px 44px; }
 }
@@ -132,9 +134,9 @@ main { flex: 1; }
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap">
-    <a class="mark" href="/" aria-label="Side of My Desk, home">
+    <a class="mark" href="/" aria-label="Side Of My Desk™, home">
       <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect x="2" y="15" width="24" height="3" rx="1.5" fill="currentColor"/><rect x="5" y="18" width="2.5" height="8" rx="1" fill="currentColor"/><rect x="20.5" y="18" width="2.5" height="8" rx="1" fill="currentColor"/><rect x="14" y="5" width="9" height="10" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 8.5h4M16.5 11.5h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-      Side of My Desk
+      Side Of My Desk&trade;
     </a>
   </div>
 </header>
@@ -143,12 +145,20 @@ main { flex: 1; }
   <section class="intro" aria-labelledby="intro-title">
     <div class="wrap">
       <h1 id="intro-title">The work that sits at the side of my desk.</h1>
-      <p class="lede">I&rsquo;m Ian Michel, a software engineer with more than twenty years of experience. Side of My Desk is my own small practice, and it does two things.</p>
+      <p class="lede">I&rsquo;m Ian Michel, a software engineer with more than twenty years of experience. Side Of My Desk&trade; is my own small practice, and it does three things.</p>
     </div>
   </section>
 
-  <section class="doors" aria-label="What Side of My Desk does">
+  <section class="doors" aria-label="What Side Of My Desk™ does">
     <div class="wrap">
+      <a class="door" href="/services/">
+        <p class="eyebrow">For businesses and teams</p>
+        <h2>Automation that drafts the work and waits for your OK.</h2>
+        <p>Claude Code setup for engineering teams, n8n and AWS automation, newsletter and podcast pipelines, and small web apps. Nothing goes out until you approve it.</p>
+        <span class="go">See services</span>
+        <span class="addr">sideofmydesk.com/services</span>
+      </a>
+
       <a class="door" href="https://parishes.sideofmydesk.com/">
         <p class="eyebrow">For small Episcopal parishes</p>
         <h2>Sunday&rsquo;s paperwork, drafted and waiting by Thursday noon.</h2>
@@ -179,7 +189,7 @@ main { flex: 1; }
           <input id="signup-email" type="email" name="email_address" autocomplete="email" placeholder="you@example.com" required>
           <button type="submit">Subscribe</button>
         </form>
-        <p class="signup-more">Want Side of My Desk Research too? It&rsquo;s a separate email, sent when a new edition is ready. <a href="https://research.sideofmydesk.com/">Sign up on the Research site</a>.</p>
+        <p class="signup-more">Want Side Of My Desk&trade; Research too? It&rsquo;s a separate email, sent when a new edition is ready. <a href="https://research.sideofmydesk.com/">Sign up on the Research site</a>.</p>
       </section>
     </div>
   </div>
@@ -209,7 +219,7 @@ main { flex: 1; }
 
 <footer class="site-foot">
   <div class="wrap">
-    <span>&copy; 2026 Side of My Desk LLC, Connecticut</span>
+    <span>&copy; 2026 Side Of My Desk LLC, Connecticut</span>
     <span>No tracking or cookies on this site.</span>
   </div>
 </footer>

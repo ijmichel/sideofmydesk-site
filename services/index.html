@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Side Of My Desk Services</title>
+<meta name="description" content="Claude Code setup for engineering teams, n8n and AWS business automation, newsletter and podcast pipelines, and small web apps. Built by Ian Michel, a software engineer with 20+ years of experience.">
+<link rel="canonical" href="https://sideofmydesk.com/services/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Side Of My Desk™">
+<meta property="og:title" content="AI automation and Claude Code setup | Side Of My Desk™">
+<meta property="og:description" content="Automation that drafts the work and waits for your OK. Claude Code for teams, n8n on AWS, content pipelines and small web apps.">
+<meta property="og:url" content="https://sideofmydesk.com/services/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='6' fill='%232c6a4d'/%3E%3Crect x='4' y='15' width='20' height='3' rx='1.5' fill='%23fff'/%3E%3Crect x='14' y='6' width='8' height='9' rx='1' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Side Of My Desk LLC","url":"https://sideofmydesk.com/services/","email":"services@sideofmydesk.com","founder":{"@type":"Person","name":"Ian Michel"},"areaServed":"US","knowsAbout":["Claude Code","n8n","AWS","Business automation","Newsletter automation","Podcast automation","Web applications"]}
+</script>
+<style>
+/* Matches sideofmydesk.com: same tokens, serif display, system body, green accent, light and dark.
+   Layout: header with nav, intro with the five-step route, four job tickets two-up, how a job runs, about, contact box. */
+:root {
+  --bg: #f5f7f3; --surface: #ffffff; --ink: #1b2822; --muted: #4c5a53; --line: #d6ddd6;
+  --accent: #2c6a4d; --accent-soft: #e3eee7; --on-accent: #ffffff;
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", P052, Georgia, serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --step--1: 0.875rem; --step-0: 1.0625rem; --step-1: 1.25rem; --step-2: 1.6rem;
+  --step-3: clamp(2rem, 1.4rem + 2.6vw, 3rem);
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111814; --surface: #18211c; --ink: #e6ede8; --muted: #a5b3ab; --line: #2b3831;
+    --accent: #7fc4a1; --accent-soft: #1d2e25; --on-accent: #0c1711; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111814; --surface: #18211c; --ink: #e6ede8; --muted: #a5b3ab; --line: #2b3831;
+  --accent: #7fc4a1; --accent-soft: #1d2e25; --on-accent: #0c1711; color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 24px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: var(--step-0); line-height: 1.6; -webkit-text-size-adjust: 100%; overflow-x: clip; }
+.wrap { max-width: 68rem; margin-inline: auto; width: 100%; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.2; text-wrap: balance; margin: 0; }
+h1 { font-size: var(--step-3); letter-spacing: -0.01em; }
+h2 { font-size: var(--step-2); }
+h3 { font-size: var(--step-1); }
+p { margin: 0; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 16px; top: 16px; background: var(--surface); padding: 8px 12px; z-index: 5; }
+.eyebrow { font-size: var(--step--1); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+
+.site-head { border-bottom: 1px solid var(--line); }
+.site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; padding-block: 18px; flex-wrap: wrap; }
+.mark { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-family: var(--font-display); font-size: var(--step-1); font-weight: 600; }
+.mark svg { flex: none; }
+.site-head ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.site-head ul a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: var(--step--1); padding: 6px 0; display: inline-block; }
+.site-head ul a:hover { color: var(--accent); }
+.site-head ul a[aria-current] { color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; }
+
+.band { padding-block: 56px; }
+.band + .band { border-top: 1px solid var(--line); }
+.lede { font-size: var(--step-1); color: var(--muted); max-width: 40rem; }
+.cta { display: inline-flex; align-items: center; justify-content: center; font: inherit; font-weight: 600; color: var(--on-accent); background: var(--accent); border: 0; border-radius: 999px; padding: 11px 22px; text-decoration: none; cursor: pointer; }
+.cta:hover { filter: brightness(1.08); }
+.ghost { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+.ghost:hover { background: var(--accent-soft); filter: none; }
+.acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+
+.intro .wrap { display: grid; gap: 18px; }
+.intro .lede { margin-top: 14px; }
+.route { list-style: none; margin: 28px 0 0; padding: 26px 8px 22px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.route::before { content: ""; position: absolute; left: 10%; right: 10%; top: 54px; height: 4px; background: var(--accent); border-radius: 2px; }
+.route li { position: relative; text-align: center; padding: 0 8px; }
+.dot { width: 60px; height: 60px; margin: 0 auto 12px; border-radius: 50%; background: var(--surface); border: 3px solid var(--accent); display: grid; place-items: center; position: relative; z-index: 1; }
+.dot svg { width: 28px; height: 28px; stroke: var(--accent); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.route li.you .dot { background: var(--accent); }
+.route li.you .dot svg { stroke: var(--on-accent); }
+.route b { display: block; font-family: var(--font-display); font-size: var(--step-0); }
+.route small { display: block; color: var(--muted); font-size: var(--step--1); line-height: 1.45; margin-top: 4px; }
+.tok { position: absolute; top: 47px; left: 10%; width: 18px; height: 18px; border-radius: 50%; background: var(--surface); box-shadow: 0 0 0 4px var(--accent); z-index: 2; animation: run 7s ease-in-out infinite; }
+@keyframes run { 0% { left: 10%; } 22% { left: 30%; } 45% { left: 50%; } 60%, 72% { left: 70%; } 96%, 100% { left: calc(90% - 18px); } }
+@media (prefers-reduced-motion: reduce) { .tok { animation: none; left: calc(70% - 9px); } }
+
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px 48px; align-items: start; }
+.split p { margin: 0 0 12px; max-width: 62ch; color: var(--muted); }
+.tix { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 32px; }
+.tk { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 26px 24px; display: flex; flex-direction: column; gap: 12px; transition: border-color .15s ease; }
+.tk:hover { border-color: var(--accent); }
+.tk header { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+.tk .no { color: var(--muted); font-weight: 600; white-space: nowrap; font-size: var(--step--1); letter-spacing: 0.08em; text-transform: uppercase; }
+.tk dl { margin: 0; display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 8px 14px; }
+.tk dt { font-weight: 600; color: var(--muted); font-size: var(--step--1); padding-top: 2px; }
+.tk dd { margin: 0; }
+.tk ul { margin: 0; padding-left: 1.1em; }
+.tk li { margin: 2px 0; }
+.price { margin-top: auto; border-top: 1px solid var(--line); padding-top: 12px; font-weight: 600; font-size: var(--step--1); }
+.parish { background: var(--accent-soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; margin-top: 24px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px 28px; align-items: center; }
+.parish p { margin: 6px 0 0; max-width: 70ch; color: var(--muted); }
+.how { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin-top: 24px; }
+.how div { border-top: 3px solid var(--accent); padding-top: 12px; }
+.how h3 { margin-bottom: 6px; }
+.how p { color: var(--muted); }
+.facts { list-style: none; margin: 6px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.facts li { padding: 12px 0; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-weight: 600; }
+.facts span { color: var(--muted); font-weight: 400; }
+.contact { background: var(--accent-soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 18px 48px; align-items: center; }
+.contact p, .ask { color: var(--muted); }
+.contact p { margin-top: 8px; }
+.ask { margin: 12px 0 0; padding-left: 1.1em; }
+.mail { font-family: var(--font-display); font-size: var(--step-2); font-weight: 600; overflow-wrap: anywhere; }
+#cpmsg { color: var(--accent); font-size: var(--step--1); min-height: 1.4em; margin-top: 8px; }
+.site-foot { border-top: 1px solid var(--line); }
+.site-foot .wrap { display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding-block: 22px; font-size: var(--step--1); color: var(--muted); }
+@media (max-width: 900px) { .how { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .band { padding-block: 40px; }
+  .split, .contact, .tix, .parish { grid-template-columns: minmax(0, 1fr); }
+  .route { grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 20px 16px; }
+  .route::before { left: 44px; right: auto; top: 30px; bottom: 30px; width: 4px; height: auto; }
+  .route li { display: grid; grid-template-columns: 60px minmax(0, 1fr); gap: 0 16px; text-align: left; align-items: center; padding: 0; }
+  .dot { margin: 0; } .tok { display: none; }
+}
+@media (max-width: 480px) { .how { grid-template-columns: minmax(0, 1fr); } .tk dl { grid-template-columns: minmax(0, 1fr); gap: 2px; } .tk dd { margin-bottom: 8px; } }
+@media (prefers-reduced-motion: reduce) { .tk { transition: none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+<div class="wrap">
+<a class="mark" href="https://sideofmydesk.com/" aria-label="Side Of My Desk™, home">
+<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect x="2" y="15" width="24" height="3" rx="1.5" fill="currentColor"/><rect x="5" y="18" width="2.5" height="8" rx="1" fill="currentColor"/><rect x="20.5" y="18" width="2.5" height="8" rx="1" fill="currentColor"/><rect x="14" y="5" width="9" height="10" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 8.5h4M16.5 11.5h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+Side Of My Desk&trade;
+</a>
+<nav aria-label="Site">
+<ul>
+<li><a href="https://sideofmydesk.com/">Home</a></li>
+<li><a href="#services" aria-current="page">Services</a></li>
+<li><a href="https://parishes.sideofmydesk.com/">Parish offices</a></li>
+<li><a href="https://research.sideofmydesk.com/">Research</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main id="main">
+
+<section class="intro band" aria-labelledby="intro-title">
+<div class="wrap">
+<div>
+<p class="eyebrow">Services</p>
+<h1 id="intro-title">Automation that drafts the work and waits for your OK</h1>
+<p class="lede">I set up Claude Code, n8n and small AWS builds that take the repeat work off your week. Every setup runs on the same pattern I use for my own business: it does the work, leaves a draft, and nothing goes out until you approve it.</p>
+<div class="acts">
+<a class="cta" href="#contact">Tell me about your week</a>
+<a class="cta ghost" href="#services">See what I build</a>
+</div>
+</div>
+<ol class="route" aria-label="How every setup runs">
+<li><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><div><b>Something happens</b><small>A schedule, an email, a form or a push to GitHub</small></div></li>
+<li><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h13"/><circle cx="19" cy="15" r="2.5"/></svg></span><div><b>The work runs</b><small>n8n, Claude Code or a GitHub Action does the steps</small></div></li>
+<li><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span><div><b>A draft waits</b><small>In your inbox, repo or docs, ready to read</small></div></li>
+<li class="you"><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><div><b>You approve</b><small>Edit it, send it back, or say yes</small></div></li>
+<li><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h13M13 7l5 5-5 5"/></svg></span><div><b>It goes out</b><small>Published, sent or deployed, with a log</small></div></li>
+<span class="tok" aria-hidden="true"></span>
+</ol>
+</div>
+</section>
+
+<section class="band" id="services">
+<div class="wrap">
+<div class="split">
+<h2>Four kinds of work, each one I already run for myself</h2>
+<div>
+<p>Side Of My Desk™ is a one-person practice. You deal with me from the first email to the last fix, and every build lives in your own accounts so you keep it if we stop working together.</p>
+<p>Each job starts with a short call about the work you repeat, then a written scope and price before anything is built.</p>
+</div>
+</div>
+
+<div class="tix">
+<article class="tk">
+<header><h3>Claude Code for your engineering team</h3><span class="no">Job 1</span></header>
+<dl>
+<dt>For</dt><dd>Tech leads and small dev teams adopting Claude Code who want it set up well the first time.</dd>
+<dt>You get</dt><dd><ul><li>A CLAUDE.md, hooks, skills and settings shaped to your repo</li><li>Code review and test checks wired into your pull requests</li><li>A GitHub Actions pipeline for one repeat job, such as release notes</li><li>A working session with your team on how to use it</li></ul></dd>
+<dt>Proof</dt><dd>I write <a href="https://sideofmydesk.com/">The Week in Claude Code</a> every Sunday and publish <a href="https://research.sideofmydesk.com/">small, repeatable tests</a> of AI coding tools, including Anthropic's code review plugin.</dd>
+</dl>
+<div class="price">Price: quoted in writing after a short call, before any work starts.</div>
+</article>
+
+<article class="tk">
+<header><h3>Business automation on n8n and AWS</h3><span class="no">Job 2</span></header>
+<dl>
+<dt>For</dt><dd>Small businesses and solo operators with weekly work that is copy, paste, check and send.</dd>
+<dt>You get</dt><dd><ul><li>n8n workflows in your own AWS account, defined as code</li><li>AI steps through Amazon Bedrock or the Claude API</li><li>Health checks and alerts, so a silent failure gets noticed</li><li>Drafts for review before anything leaves the building</li></ul></dd>
+<dt>Proof</dt><dd>My own business runs this way: n8n on AWS built with Terraform, private network access, secrets in a vault, and a pull request as the gate for every change.</dd>
+</dl>
+<div class="price">Price: quoted in writing after a short call, before any work starts.</div>
+</article>
+
+<article class="tk">
+<header><h3>Newsletter, podcast and video pipelines</h3><span class="no">Job 3</span></header>
+<dl>
+<dt>For</dt><dd>Creators, consultants and companies who publish on a schedule and want the assembly off their plate.</dd>
+<dt>You get</dt><dd><ul><li>Sources gathered and a draft issue or episode written on schedule</li><li>Your approval step, then publishing to email, web, RSS or YouTube</li><li>SEO titles, descriptions and tags on every piece</li></ul></dd>
+<dt>Proof</dt><dd><a href="https://www.youtube.com/@aiattheedge">AI At The Edge</a>, a daily AI news podcast built and published automatically every morning, and <a href="https://sideofmydesk.com/">Side Of My Desk™ Sunday: AI News</a>, drafted automatically and sent after I approve it.</dd>
+</dl>
+<div class="price">Price: quoted in writing after a short call, before any work starts.</div>
+</article>
+
+<article class="tk">
+<header><h3>Small web apps and websites</h3><span class="no">Job 4</span></header>
+<dl>
+<dt>For</dt><dd>Small organizations that need a site, or a simple app around one workflow, without a monthly platform bill.</dd>
+<dt>You get</dt><dd><ul><li>A static site or small app on GitHub Pages or AWS</li><li>Sign-in, forms and email where the job needs them</li><li>Code you own in your own repository</li></ul></dd>
+<dt>Proof</dt><dd>A workflow web app for a scientific journal editor, built in 2025 and still maintained, and a parish website rebuild with a question-and-answer site that uses passkey sign-in.</dd>
+</dl>
+<div class="price">Price: quoted in writing after a short call, before any work starts.</div>
+</article>
+</div>
+
+<div class="parish">
+<div>
+<h3>Run a parish office?</h3>
+<p>The Sunday handout, prayer list and service email, drafted by Thursday noon. There is a 60-day pilot with its own page.</p>
+</div>
+<a class="cta" href="https://parishes.sideofmydesk.com/">See the parish pilot</a>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>How a job runs</h2>
+<div class="how">
+<div><h3>A short call</h3><p>You walk me through the week. I find the step that costs the most time.</p></div>
+<div><h3>Scope in writing</h3><p>What I'll build, what it costs, and how we'll know it works, before any work starts.</p></div>
+<div><h3>Built in your accounts</h3><p>Your email, your cloud, your repo. Access limited to what the job needs.</p></div>
+<div><h3>Drafts first</h3><p>It runs in review mode until you trust it. You decide what can go out on its own.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap split">
+<div>
+<h2>Who you'd work with</h2>
+</div>
+<div>
+<p>I&rsquo;m Ian Michel, a software engineer and architect with more than twenty years of building enterprise systems. Side Of My Desk™ is my own practice, based in Connecticut.</p>
+<p>I build for myself first. The podcast, the newsletter, the research and the parish automation all run on the setups described above.</p>
+<ul class="facts">
+<li>Experience <span>20+ years in software engineering</span></li>
+<li>Patents <span>Two US patents</span></li>
+<li>Based in <span>Connecticut, working remotely</span></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="band" id="contact" aria-labelledby="contact-title">
+<div class="wrap">
+<div class="contact">
+<div>
+<h2 id="contact-title">Tell me about your week</h2>
+<p>A few lines is plenty. I read and answer my own email.</p>
+<ul class="ask">
+<li>What you repeat every week</li>
+<li>Which tools it touches today</li>
+<li>What a good week would look like</li>
+</ul>
+</div>
+<div>
+<div class="mail" id="addr">services@sideofmydesk.com</div>
+<div class="acts">
+<a class="cta" href="mailto:services@sideofmydesk.com?subject=Side%20Of%20My%20Desk%20services">Email me</a>
+<button class="cta ghost" id="cp" type="button">Copy address</button>
+</div>
+<div id="cpmsg" role="status"></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="site-foot">
+<div class="wrap">
+<span>&copy; 2026 Side Of My Desk LLC, Connecticut</span>
+<span><a href="https://www.youtube.com/@aiattheedge">YouTube</a> · <a href="https://research.sideofmydesk.com/">Research</a> · <a href="https://parishes.sideofmydesk.com/">Parish offices</a></span>
+</div>
+</footer>
+<script>
+{
+const b=document.getElementById('cp'),m=document.getElementById('cpmsg');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('services@sideofmydesk.com');m.textContent='Copied.'}catch(e){m.textContent='Copy blocked here. The address is above.'}});
+}
+</script>
+</body>
+</html>
