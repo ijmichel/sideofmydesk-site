@@ -1,0 +1,35 @@
+[
+  {
+    "id": "kayivG9fHWs",
+    "slug": "on-prem-claude-ai-agents-for-business-users",
+    "title": "On-Prem Claude: AI Agents for Business Users",
+    "summary": "Companies can now run Claude inside their own data center, through AWS AI Factories and Amazon Bedrock. I make the case that this matters less for developers and more for business users.",
+    "published": "2026-12-06",
+    "seconds": 235,
+    "points": [
+      "What an AI Factory is, and who can see the data",
+      "Why data access is the thing holding agents back",
+      "The catch, and which team should get an agent first"
+    ],
+    "links": [
+      {"label": "Read the full issue", "url": "https://aiattheedge.github.io/sunday-ai-news/"}
+    ]
+  },
+  {
+    "id": "nSp_vWTHrMI",
+    "slug": "claude-code-review-plugin-vs-just-asking",
+    "title": "Claude Code Code-Review Plugin vs Just Asking: I Tested 120 AI Reviews",
+    "summary": "I ran Anthropic's official code-review plugin against a plain prompt on 15 real code changes with two Claude models. Just asking found about twice as many of the known mistakes, for less money.",
+    "published": "2026-11-18",
+    "seconds": 394,
+    "points": [
+      "What the plugin still does well: it says less, and more of it is right",
+      "Whether plugins age badly as models improve",
+      "The limits: a small first look, with AI grading that no person checked"
+    ],
+    "links": [
+      {"label": "Read the paper", "url": "https://research.sideofmydesk.com/edition-1/"},
+      {"label": "Code and results", "url": "https://github.com/sideofmydesk/frontier-eval"}
+    ]
+  }
+]
